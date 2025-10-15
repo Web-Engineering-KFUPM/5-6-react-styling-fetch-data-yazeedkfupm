@@ -3,7 +3,7 @@ import { Card, Button } from 'react-bootstrap'
 
 function UserCard({ user, onUserClick }) {
   return (
-    <Card className="user-card">
+    <Card className="user-card text-center h-100">
       <Card.Body>
         <div>
           <div className="user-avatar">
@@ -17,11 +17,14 @@ function UserCard({ user, onUserClick }) {
           <strong>Email:</strong> {user.email}<br />
           <strong>Phone:</strong> {user.phone}
         </Card.Text>
-      {/* Buttotn*/}
       
+    <Button variant="primary" onClick={() => onUserClick(user)}>
+    View Details
+    </Button>
+
       </Card.Body>
     </Card>
-  )
+  ) 
 }
 
 export default UserCard
